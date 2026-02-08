@@ -1,0 +1,30 @@
+/* Tổng quát cho toàn bộ website */
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; padding: 20px; background-color: #f4f4f9; }
+h1, h2 { color: #333; text-align: center; }
+nav ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 20px; }
+nav a { text-decoration: none; color: #007bff; font-weight: bold; }
+
+/* Bài 1: Carousel */
+.carousel-container { position: relative; width: 100%; max-width: 800px; margin: 20px auto; overflow: hidden; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+.carousel-slide { display: flex; transition: transform 0.5s ease-in-out; }
+.slide-img { min-width: 100%; height: 450px; object-fit: cover; }
+.btn-nav { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(0,0,0,0.6); color: white; border: none; padding: 15px; cursor: pointer; border-radius: 50%; width: 50px; height: 50px; }
+.next { right: 10px; }
+.prev { left: 10px; }
+
+/* Bài 2: To-Do List với CSS Grid */
+.todo-app { max-width: 600px; margin: 30px auto; background: white; padding: 20px; border-radius: 8px; }
+.input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+.todo-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; }
+.todo-text { background: #eee; padding: 12px; border-radius: 4px; word-break: break-all; }
+.btn-action { padding: 8px 15px; border: none; border-radius: 4px; cursor: pointer; color: white; }
+.btn-add { background: #28a745; }
+.btn-edit { background: #ffc107; color: black; }
+.btn-delete { background: #dc3545; }
+
+/* Bài 3: Game đoán số */
+.game-container { text-align: center; max-width: 400px; margin: auto; background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+input[type="number"] { padding: 10px; width: 60px; text-align: center; font-size: 1.2rem; }
+.hidden { display: none; }
+#firework { font-size: 50px; margin-top: 20px; animation: bounce 0.6s infinite alternate; }
+@keyframes bounce { from { transform: translateY(0); } to { transform: translateY(-20px); } }

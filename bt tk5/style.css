@@ -1,0 +1,4 @@
+.acc-header { background: #eee; padding: 15px; cursor: pointer; border-bottom: 1px solid #ccc; font-weight: bold; display: flex; justify-content: space-between; }
+.acc-body { max-height: 0; overflow: hidden; transition: 0.3s ease-out; background: #fafafa; }
+.acc-item.active .acc-body { max-height: 100px; padding: 10px; }
+.acc-item.active .icon { transform: rotate(45deg); }

@@ -1,0 +1,6 @@
+.bmi-card { max-width: 300px; margin: 50px auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; text-align: center; font-family: Arial; }
+.input-group { margin-bottom: 15px; text-align: left; }
+.input-group input { width: 100%; padding: 8px; box-sizing: border-box; }
+#btn-calc { width: 100%; padding: 10px; background: #1a73e8; color: white; border: none; cursor: pointer; font-weight: bold; }
+#result-box { margin-top: 20px; padding: 10px; background: #f0f8ff; border-radius: 5px; }
+.hidden { display: none; }

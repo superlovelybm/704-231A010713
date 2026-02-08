@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài 3: Game đoán số</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="index.html">⬅ Quay lại</a>
+    <div class="game-container">
+        <h2>Đoán số may mắn</h2>
+        <p>Chọn một số từ 1 đến 100:</p>
+        <input type="number" id="guessInput" min="1" max="100">
+        <button class="btn-action btn-add" onclick="checkGuess()">Đoán!</button>
+        <p id="feedback"></p>
+        <p>Số lần thử: <span id="attemptCount">0</span></p>
+        <div id="firework" class="hidden">🎆 CHIẾN THẮNG! 🎆</div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
